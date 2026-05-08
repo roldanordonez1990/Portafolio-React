@@ -164,20 +164,20 @@ export const About = () => {
                         <span className="titulacion">
                           QA Automation Engineer
                         </span>{" "}
-                        para el proyecto&nbsp;
-                        <strong>
-                          <Link
-                            className="icon2 titulacion"
-                            to="https://lleego.com/"
-                            target="_blank"
-                          >
-                            Lleego Travel Market,
-                          </Link>
-                        </strong>
-                        &nbsp;enfocado en garantizar la calidad del software
-                        mediante pruebas automatizadas. API testing con{" "}
-                        <span className="titulacion">Postman en</span>
-                        <span className="titulacion"> JavaScript</span>.
+                          para el proyecto&nbsp;
+                          <strong>
+                            <Link
+                              className="icon2 titulacion"
+                              to="https://lleego.com/"
+                              target="_blank"
+                            >
+                              Lleego Travel Market,
+                            </Link>
+                          </strong>
+                          &nbsp;enfocado en garantizar la calidad del software
+                          mediante pruebas automatizadas. API testing con{" "}
+                          <span className="titulacion">Postman en</span>
+                          <span className="titulacion"> JavaScript</span>. <span className="titulacion">Integración con IA, MCPs y automatización inteligente de procesos mediante agentes.</span>
                       </p>
                     </div>
                     <div className="success-button-container">
