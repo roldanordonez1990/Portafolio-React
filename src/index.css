@@ -10,6 +10,69 @@ body {
   font-family: "Zen Kaku Gothic Antique", sans-serif;
 }
 
+.aviso-cookies {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 100px;
+  padding: 20px 16px;
+  box-sizing: border-box;
+  border-top: 2px solid #ab8616;
+  background: rgba(245, 245, 245, 0.78);
+  color: #333631;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.aviso-cookies p {
+  width: min(100%, 900px);
+  min-width: 0;
+  margin: 0;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.aviso-cookies p > strong:first-child {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.aviso-cookies button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 5px 10px;
+  border: 1px solid #333631;
+  border-radius: 5px;
+  background: transparent;
+  color: #333631;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.aviso-cookies button:hover {
+  background: #ab8616;
+  color: #f5f5f5;
+}
+
+@media screen and (max-width: 505px) {
+  .aviso-cookies {
+    gap: 8px;
+    padding: 16px 12px;
+    text-align: center;
+  }
+
+  .aviso-cookies p {
+    width: 100%;
+  }
+}
+
 /* From Uiverse.io by mohamedkhire */ 
 .cardzz::before {
   border-radius: 50%;
@@ -209,6 +272,21 @@ body {
 
 .header {
   display: flex;
+  height: 120px;
+  align-items: center;
+  padding: 14px 0 10px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  border-bottom: 2px solid black;
+  background: transparent;
+  transition: background-color 450ms ease, backdrop-filter 450ms ease;
+}
+
+.header-scrolled {
+  background: rgba(245, 245, 245, 0.78);
+  backdrop-filter: blur(3px);
 }
 
 /*Con flex-grow a 1 damos el mismo espacio a ambos, logo y nav*/
@@ -220,8 +298,8 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  line-height: 270px;
-  margin-top: -48px;
+  line-height: 100px;
+  margin-top: 0;
   margin-right: -39px;
 }
 
@@ -263,13 +341,12 @@ header #close {
 
 .header img {
   width: 200px;
-  margin-top: 40px;
+  margin-top: 0;
   margin-left: -53px;
 }
 
 .separador1 {
-  margin-top: -100px;
-  border-top: 2px solid black;
+  display: none;
 }
 
 .separador-nombre {
@@ -388,6 +465,19 @@ h2 .name {
 
 .container-proyectos-titulo {
   margin-top: 31px;
+}
+
+#aviso-legal {
+  margin-bottom: 0;
+}
+
+#aviso-legal .container-proyectos-titulo {
+  margin-top: 50px;
+}
+
+#aviso-legal .arrow {
+  margin-top: 30px;
+  margin-bottom: 30px;
 }
 
 .thumbs-wrapper {
@@ -839,17 +929,44 @@ h2 .name {
 }
 
 .footer {
-  height: 100px;
+  min-height: 100px;
+  height: auto;
+  padding: 0 12px 12px;
+  box-sizing: border-box;
   border-top: 2px solid black;
   line-height: 30px;
   text-align: center;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   background: linear-gradient(90deg, #f5f5f5, #dedede);
 }
 
 .div-footer {
   display: flex;
   justify-content: center;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  max-width: 100%;
+}
+
+.legal-link {
+  margin-left: 3px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: gray;
+  text-decoration: none;
+  transition: all 300ms;
+}
+
+.legal-link:hover {
+  color: #ab8616;
 }
 
 .icon1,
@@ -1361,6 +1478,12 @@ textarea::placeholder {
 
 /*Media para el Inicio/Menú*/
 @media screen and (max-width: 1100px) {
+  .header {
+    height: auto;
+    min-height: 70px;
+    padding: 0;
+  }
+
   #logo2 {
     display: block;
     margin-top: -2px;
@@ -1384,6 +1507,7 @@ textarea::placeholder {
     cursor: pointer;
     line-height: 30px;
     margin-bottom: -1px;
+    padding-bottom: 7px;
   }
 
   .header nav ul a {
@@ -1415,7 +1539,7 @@ textarea::placeholder {
 
   #toggle:checked ~ .navegacion,
   .header nav ul {
-    max-height: 100%;
+    max-height: none;
     /*De esta forma he conseguido por fin fijar el menú en el centro sin que se mueva*/
     margin-right: 26px;
     margin-top: 0px;

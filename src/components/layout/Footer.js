@@ -13,7 +13,10 @@ export const Footer = () => {
           <i className="fab fa-github fa-lg mt-1 fa-2x"><span className="sr-only"></span></i>
         </Link>
       </div>
-      <span>&copy; 2023 Francisco Roldán </span>
+      <div className="footer-legal">
+        <span>&copy; 2023 Francisco Roldán /</span>
+        <Link className="legal-link" to="/aviso-legal">Aviso Legal y Privacidad</Link>
+      </div>
     </footer>
   )
 }
