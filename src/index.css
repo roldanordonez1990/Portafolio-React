@@ -289,6 +289,32 @@ body {
   backdrop-filter: blur(3px);
 }
 
+.header-scrolled::before,
+.header-scrolled::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 0;
+  width: 90px;
+  content: "";
+  pointer-events: none;
+}
+
+.header-scrolled::before {
+  left: -35px;
+  background: linear-gradient(to right, #fff 10%, rgba(255, 255, 255, 0));
+}
+
+.header-scrolled::after {
+  right: -35px;
+  background: linear-gradient(to left, #fff 10%, rgba(255, 255, 255, 0));
+}
+
+.header-scrolled > * {
+  position: relative;
+  z-index: 1;
+}
+
 /*Con flex-grow a 1 damos el mismo espacio a ambos, logo y nav*/
 .header nav {
   flex-grow: 1;
