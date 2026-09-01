@@ -90,8 +90,7 @@ export const AvisoLegal = () => {
       <p>
         Los datos personales que puedan recabarse a través de este sitio web
         (por ejemplo, mediante formularios de contacto) se tratarán conforme a
-        lo establecido en la Política de Privacidad, disponible en [enlace a
-        política de privacidad], en cumplimiento del Reglamento (UE) 2016/679
+        lo establecido en<Link className="legal-link" to="/aviso-legal">este Aviso Legal</Link>, en cumplimiento del Reglamento (UE) 2016/679
         (RGPD) y la Ley Orgánica 3/2018 de Protección de Datos Personales y
         garantía de los derechos digitales (LOPDGDD).
       </p>

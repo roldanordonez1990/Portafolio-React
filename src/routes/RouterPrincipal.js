@@ -18,6 +18,7 @@ import { Error } from '../components/Error';
 import { Blog } from '../components/proyectos/Blog';
 import { Rrss } from '../components/proyectos/Rrss';
 import { AvisoLegal } from '../components/AvisoLegal';
+import { AvisoCookies } from '../components/AvisoCookies';
 
 
 export const RouterPrincipal = () => {
@@ -50,6 +51,7 @@ export const RouterPrincipal = () => {
         </Routes>
         {/*Footer*/}
         <Footer/>
+        <AvisoCookies/>
     </HashRouter>
   )
 }

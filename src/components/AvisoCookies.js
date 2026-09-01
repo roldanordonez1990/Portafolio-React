@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 
 const STORAGE_KEY = "aviso-sin-cookies-visto";
 
@@ -23,7 +24,7 @@ export const AvisoCookies = () => {
         No utilizamos cookies para realizar seguimiento, mostrar publicidad ni
         analizar tu navegación. Para
         más información sobre el tratamiento de datos personales, consulta
-        nuestra <strong>Política de Privacidad</strong>.
+        nuestra <Link className="legal-link" to="/aviso-legal"><strong>Política de Privacidad</strong>.</Link>
       </p>
       <button type="button" onClick={handleClose}>
         Entendido
