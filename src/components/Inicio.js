@@ -36,7 +36,7 @@ export const Inicio = () => {
         </div>
         <div className="boxs">
           <div className="box2">
-            <img alt="logo" src="/images/fotooo.png" />
+            <img alt="fotoPpal" src="/images/fotooo.png" />
           </div>
         </div>
       </section>
@@ -46,20 +46,20 @@ export const Inicio = () => {
       <div className="cards cardz">
         <Link className="linkservices" to="/servicios/daw">
           <div className="cardzz red">
-            <img alt="logo" src="/images/icons8-desarrollo-web-50.png" />
+            <img alt="DW" src="/images/icons8-desarrollo-web-50.png" />
 
             <p className="tip">Desarrollo Web</p>
           </div>
         </Link>
         <Link className="linkservices" to="/servicios/auto">
           <div className="cardzz blue">
-            <img alt="logo" src="/images/icons8-configuraci-n-3-unscreen.gif" />
+            <img alt="Auto" src="/images/icons8-configuraci-n-3-unscreen.gif" />
             <p className="tip">Automatizacion</p>
           </div>
         </Link>
         <Link className="linkservices" to="/servicios/qa">
           <div className="cardzz green">
-            <img alt="logo" src="/images/icons8-insecto-64.png" />
+            <img alt="qa" src="/images/icons8-insecto-64.png" />
             <p className="tip qatext">QA</p>
           </div>
         </Link>

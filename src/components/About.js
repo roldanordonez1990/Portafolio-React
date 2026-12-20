@@ -381,7 +381,7 @@ export const About = () => {
               </div>
               <div className="exp-box">
                 <div className="item-mask2">
-                  <img src="/images/postman.png" alt="node" className="midu" />
+                  <img src="/images/postman.png" alt="postman" className="midu" />
                 </div>
               </div>
               <div className="exp-box">
