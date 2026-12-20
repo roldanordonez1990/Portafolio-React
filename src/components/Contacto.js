@@ -18,6 +18,12 @@ export const Contacto = () => {
             En cambio, si prefieres no usar este formulario, puedes enviarme un mensaje a:
           </p>
           <p className="p-correo">
+            <span className="correo-personal">info@froldanweb.es</span>
+              <div className="correo-personal1-email">
+                <img alt="logo" src="/images/correo-electronico.png" />
+              </div>
+          </p>
+          <p className="p-correo">
             <span className="correo-personal">roldanordonez.francisco@gmail.com</span>
               <div className="correo-personal1-email">
                 <img alt="logo" src="/images/correo-electronico.png" />

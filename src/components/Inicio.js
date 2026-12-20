@@ -15,13 +15,12 @@ export const Inicio = () => {
           <hr className="separador-nombre" />
           <p>
             <strong>Desarrollador de Aplicaciones Web</strong> y
-            <strong> QA Automation Engineer</strong>. Experiencia en proyectos
-            del sector bancario, turístico y comercio electrónico.
+            <strong> QA Automation Engineer</strong> con experiencia en proyectos de banca, turismo y e-commerce.
           </p>
           <p>
-            Actualmente como <strong>QA Automation</strong>, he desarrollado
-            habilidades sólidas en la creación y ejecución de test
-            automatizados, garantizando la calidad del software.
+            Consolidado como <strong>QA Automation</strong>, he desarrollado
+            habilidades sólidas en la infraestructura de pruebas
+            garantizando la calidad del software.
           </p>
           <p className="ajustepBtn">
             Me interesan las últimas tendencias en tecnología y busco
@@ -119,7 +118,7 @@ export const Inicio = () => {
           </span>
           <br />
           <span className="texto-tecnologias">
-            JavaScript, Postman, Cypress
+            AI Agents, Postman, Playwright, JS
           </span>
           <hr className="hr-exp" />
         </div>
