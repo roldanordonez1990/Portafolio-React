@@ -26,8 +26,8 @@ export const AvisoLegal = () => {
       <p>
         <strong>Titular:</strong> Francisco Roldán<br />
         <strong>Correo electrónico de contacto:</strong>{" "}
-        roldanordonez.francisco@gmail.com<br />
-        <strong>Nombre de dominio:</strong> www.froldanweb.es<br />
+        info@froldanweb.es<br />
+        <strong>Nombre de dominio:</strong> froldanweb.es<br />
         <strong>Actividad:</strong> Portfolio profesional y desarrollo web
       </p>
 
