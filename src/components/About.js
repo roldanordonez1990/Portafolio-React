@@ -176,8 +176,8 @@ export const About = () => {
                           </strong>
                           &nbsp;enfocado en garantizar la calidad del software
                           mediante pruebas automatizadas. API testing con{" "}
-                          <span className="titulacion">Postman en</span>
-                          <span className="titulacion"> JavaScript</span>. <span className="titulacion">Integración con IA, MCPs y automatización inteligente de procesos mediante agentes.</span>
+                          <span className="titulacion">Postman,</span> E2E con
+                          <span className="titulacion"> Playwright</span>, <span className="titulacion"> integración con IA, MCPs y agentes para optimizar los procesos de testing.</span>
                       </p>
                     </div>
                     <div className="success-button-container">
